@@ -1,0 +1,17 @@
+# catalog-info.yaml — repo myorg/sonarqube-quality-gate
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: sonarqube-quality-gate
+  title: SonarQube Server
+  description: Servidor de análise estática de código e vulnerabilidades.
+  tags: [java, quality, security]
+  annotations:
+    github.com/project-slug: myorg/sonarqube-quality-gate
+spec:
+  type: service
+  lifecycle: production
+  owner: group:squad-devex
+  system: devex-platform
+  dependsOn:
+    - resource:default/k8s-cluster-platform
